@@ -1,4 +1,6 @@
-Welcome to the wiki for this repository! This page will show you how to install Git and GitHub Desktop. **It's best to choose either one or the other - you can't choose both!**
+Welcome to the wiki for this repository! This page will show you how to install Git and GitHub Desktop. 
+
+For beginners, we recommend GitHub Desktop. For those who feel more confident, use Git. (Even if you use GitHub Desktop, I recommend you have a look at the Git commands and how they work.)
 
 # GitHub Desktop
 1. [Download and install GitHub Desktop.](https://desktop.github.com/)
